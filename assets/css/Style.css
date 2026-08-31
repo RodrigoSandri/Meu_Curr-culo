@@ -1,9 +1,9 @@
-.foto-perfil{
-    border-radius: 100%;
+.foto-perfil {
+    border-radius: 50%;
     max-width: 200px;
     border: 1px solid black;
 }
 
-body{
+body {
     background-color: #f7f7f7;
 }
